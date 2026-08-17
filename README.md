@@ -1,0 +1,2 @@
+# CursorChat
+CursorChatRepo
